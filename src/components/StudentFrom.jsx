@@ -150,6 +150,7 @@ function StudentForm({ onAjouterEtudiant }) {
             }
           }}
         />
+        
       </div>
 
       <button type="submit" className="btn-submit">Ajouter</button>
